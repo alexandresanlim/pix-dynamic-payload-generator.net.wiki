@@ -1,1 +1,1 @@
-Welcome to the pix-dynamic-payload-generator.net wiki!
+Bem vindo ao pix-dynamic-payload-generator.net wiki!
