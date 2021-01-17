@@ -1,4 +1,4 @@
-# Gerar QR Code estático
+# QR Code estático, como gerar?
 
 1 - Crie uma instância de Cobrança passando por parâmetro a chave pix.
 
