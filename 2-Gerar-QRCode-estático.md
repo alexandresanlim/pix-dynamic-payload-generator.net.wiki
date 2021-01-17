@@ -1,0 +1,1 @@
+## Saiba como gerar [aqui](https://github.com/alexandresanlim/pix-payload-generator.net)
