@@ -1,3 +1,5 @@
+# Gerar QRCode estático
+
 1 - Crie uma instância de Cobrança passando por parâmetro a chave pix.
 
 ```csharp
@@ -46,6 +48,6 @@ Retornará uma string como esta:
 # Testes
 - Copie a string gerada para [este site](https://pix.nascent.com.br/tools/pix-qr-decoder/) para validar e ver o QRCode.
 
-# Importante!
+# ⚠ Importante!
 Se necessita somente das funcionalidades de "QRCode estático" na sua aplicação , somente este pacote será o necessário:
 https://github.com/alexandresanlim/pix-payload-generator.net
