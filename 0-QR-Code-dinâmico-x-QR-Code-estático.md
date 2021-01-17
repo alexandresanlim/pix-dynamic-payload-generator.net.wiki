@@ -1,4 +1,4 @@
-# QRCode Dinâmico
+# QR Code Dinâmico
 
 Ideal para sistemas ERP e ou onde necessita do acompanhamento do status de cada cobrança, vinculo com pedidos, inclusão de multas, juros e outros. 
 Carrega as características de uma fatura de cobrança.
@@ -15,7 +15,7 @@ Carrega as características de uma fatura de cobrança.
 #### ⚠ Importante!
 - Não é possível pagar cobranças geradas em ambiente de homologação/desenvolvimento.
 
-# QRCode Estático
+# QR Code Estático
 Ideal para cobranças simples, sem a necessidade do acompanhamento de status ou outros tipos de registros.
 Carrega as característica da maquininha de cartão.
 
@@ -29,6 +29,6 @@ Carrega as característica da maquininha de cartão.
 - Não é possível usar quaisquer endpoints da [api oficial do pix](https://bacen.github.io/pix-api/#/Pix/get_pix)
 
 #### ⚠ Importante!
-- Não é possivel pagar para si mesmo usando a mesma Chave x PSP, ex: gerar um QrCode para uma chave na Nubank e tentar pagar com a própria conta da Nubank.
+- Não é possível pagar para si mesmo usando a mesma Chave x PSP, ex: gerar um QrCode para uma chave na Nubank e tentar pagar com a própria conta da Nubank.
 
 ## Saiba como gerar [aqui](https://github.com/alexandresanlim/pix-payload-generator.net)
