@@ -1,4 +1,4 @@
-# QRCode dinâmico
+# QR Code dinâmico
 
 1 - Crie uma cobrança
 
@@ -53,7 +53,7 @@ var cob = await cobRequest.GetByTxId("496b0fd872ba49a0ad5b55572debdabf");
  var payload = cob.ToPayload(new Merchant("Alexandre Lima", "Presidente Prudente"));
 ```
 
-3 - Pegar uma string para setar em um QrCode a partir do Payload gerado
+3 - Pegar uma string para setar em um QR Code a partir do payload gerado
 
 ```csharp
  var stringToQrCode = payload.GenerateStringToQrCode();
@@ -65,4 +65,4 @@ Retornará uma string como esta:
 00020126880014br.gov.bcb.pix2566qrcodes-pix.gerencianet.com.br/v2/47cfcf6092c342e7bf2a24036d03ca9952040000530398654041.005802BR5914Alexandre Lima6019Presidente Prudente62290525496b0fd872ba49a0ad5b55572630459AE
 ```
 
-4 - Por fim, basta setar em um QRCode! ;)
+4 - Por fim, basta setar em um QR Code! ;)
