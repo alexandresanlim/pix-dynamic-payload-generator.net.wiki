@@ -32,5 +32,3 @@ Carrega as característica da maquininha de cartão.
 
 #### ⚠ Importante!
 - Não é possível pagar para si mesmo usando a mesma Chave x PSP, ex: gerar um QrCode para uma chave na Nubank e tentar pagar com a própria conta da Nubank.
-
-## Saiba como gerar [aqui](https://github.com/alexandresanlim/pix-payload-generator.net)
