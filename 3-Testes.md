@@ -1,6 +1,6 @@
 # Testes
 
-Este projeto possui [testes](https://github.com/alexandresanlim/pix-dynamic-payload-generator.net/tree/master/pix-dynamic-payload-generator.net-test) onde poderão ser usados para fazer os requests conforme necessidade, siga estes passos para isso:
+Este projeto possui [testes](https://github.com/alexandresanlim/pix-dynamic-payload-generator.net/tree/master/pix-dynamic-payload-generator.net-test) onde poderão ser usados para fazer os requests conforme sua necessidade, siga estes passos para isso:
 
 1 - Incluir o certificado disponibilizado pelo seu PSP na raiz do projeto, nas propriedades do mesmo marcar o "Copy to output directory" como "Copy always".
 
