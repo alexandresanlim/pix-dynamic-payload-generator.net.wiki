@@ -1,4 +1,6 @@
-# QR Code Dinâmico
+# QR Code estático x QR Code dinâmico
+
+## QR Code Dinâmico
 
 Ideal para sistemas ERP e ou onde necessita do acompanhamento do status de cada cobrança, vinculo com pedidos, inclusão de multas, juros e outros. 
 Carrega as características de uma fatura de cobrança.
@@ -15,7 +17,7 @@ Carrega as características de uma fatura de cobrança.
 #### ⚠ Importante!
 - Não é possível pagar cobranças geradas em ambiente de homologação/desenvolvimento.
 
-# QR Code Estático
+## QR Code Estático
 Ideal para cobranças simples, sem a necessidade do acompanhamento de status ou outros tipos de registros.
 Carrega as característica da maquininha de cartão.
 
