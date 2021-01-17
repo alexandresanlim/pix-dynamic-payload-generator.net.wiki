@@ -6,7 +6,7 @@ Instale [este pacote](https://www.nuget.org/packages/pix-dynamic-payload-generat
 Install-Package pix-dynamic-payload-generator.net
 ```
 
-E inicie:
+E inicie na sua aplicação:
 
 ```csharp
  new StartConfig(
