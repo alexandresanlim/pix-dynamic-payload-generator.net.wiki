@@ -1,4 +1,4 @@
-# Testes
+# QR Code dinâmico, testes
 
 Este projeto possui [testes](https://github.com/alexandresanlim/pix-dynamic-payload-generator.net/tree/master/pix-dynamic-payload-generator.net-test) onde poderão ser usados para fazer os requests conforme sua necessidade, siga estes passos para isso:
 
