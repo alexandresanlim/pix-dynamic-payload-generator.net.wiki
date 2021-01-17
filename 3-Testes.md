@@ -4,18 +4,15 @@ Este projeto possui [testes](https://github.com/alexandresanlim/pix-dynamic-payl
 
 1 - Incluir o certificado disponibilizado pelo seu PSP na raiz do projeto, nas propriedades do mesmo marcar o "Copy to output directory" como "Copy always".
 
-2 - Iniciar seus dados de autenticação no construtor:
+2 - Em [TestBase](https://github.com/alexandresanlim/pix-dynamic-payload-generator.net/blob/master/pix-dynamic-payload-generator.net-test/Base/UnitTestBase.cs) inicie seus dados de autenticação:
 
 ```csharp
-public UnitTest1()
-{
-   new StartConfig(
-       _baseUrl: "https://api-pix-h.seupsp.com.br",
-       _clientId: "client-id-fornecido-pelo-psp",
-       _clientSecret: "client-secret-fornecido-pelo-psp",
-      _certificate: new System.Security.Cryptography.X509Certificates.X509Certificate2(@".\certificado.p12")
-       );
-}
+new StartConfig(
+                _baseUrl: "https://api-pix.seupsp.com.br",
+                _clientId: "Client_Id_",
+                _clientSecret: "Client_Secret_",
+                _certificate: new System.Security.Cryptography.X509Certificates.X509Certificate2(@".\certificado.p12")
+                );
 ```
 Use conforme sua necessidade.
 
