@@ -3,7 +3,7 @@
 1 - Crie uma cobrança
 
 ```csharp
-var cob = new CobRequest(_chave: "1b0e2743-0769-4f21-b0b7-9cfddb2a5a2b")
+var cob = new CobRequest(_chave: "{CHAVE PIX CADASTRADA NO PSP}")
 {
     Calendario = new Calendario
     {
@@ -50,7 +50,7 @@ var cob = await cobRequest.GetByTxId("496b0fd872ba49a0ad5b55572debdabf");
 
 2 - Gerar o Payload a partir da cobrança gerada
 ```csharp
- var payload = cob.ToPayload(new Merchant("Alexandre Lima", "Presidente Prudente"));
+ var payload = cob.ToPayload(new Merchant("{NOME DO COMERCIANTE}", "{CIDADE DO COMERCIANTE}"));
 ```
 
 3 - Pegar uma string para setar em um QR Code a partir do payload gerado
