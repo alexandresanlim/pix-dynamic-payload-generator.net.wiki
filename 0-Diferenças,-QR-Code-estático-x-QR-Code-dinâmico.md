@@ -10,6 +10,7 @@ Carrega as características de uma fatura de cobrança.
 - É possível usar todos os end points da [api oficial do pix](https://bacen.github.io/pix-api/#/Pix/get_pix) disponibilizadas pelo seu PSP
 
 #### ❌ Pontos fracos:
+- Não pode ser "reaproveitado"
 - Requer um PSP
 - Necessita de autenticação
 - Necessita de conexão com a internet
@@ -22,6 +23,7 @@ Ideal para cobranças simples, sem a necessidade do acompanhamento de status ou 
 Carrega as característica da maquininha de cartão.
 
 #### ✅ Pontos fortes:
+- Pode ser "Reaproveitado"
 - Não necessita de conexão com a internet
 - Não necessita de autenticação
 - Não requer um PSP
