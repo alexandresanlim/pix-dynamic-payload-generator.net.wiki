@@ -47,7 +47,3 @@ Retornará uma string como esta:
 
 # Testes
 - Copie a string gerada para [este site](https://pix.nascent.com.br/tools/pix-qr-decoder/) para validar e ver o QR Code.
-
-# ⚠ Importante!
-Se necessita somente das funcionalidades de "QR Code estático" na sua aplicação , somente este pacote será o necessário:
-https://github.com/alexandresanlim/pix-payload-generator.net
